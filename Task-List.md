@@ -1,6 +1,7 @@
 # Here is current list of tasks we are working on:
 
 Assigned tasks:
+
 **8. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020**
 
 1. Product Details Screen UI
