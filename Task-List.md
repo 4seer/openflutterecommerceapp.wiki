@@ -2,7 +2,9 @@
 
 Assigned tasks:
 
-**8. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020**
+**8. Sign in/ Sign up / Forgot Password Screen UI - Responsible [Valentina M. Konjukhova](https://github.com/Yahhi), Deadline February 17th, 2020**
+
+**9. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020**
 
 1. Product Details Screen UI
 ![](https://miro.medium.com/max/1102/1*PsS-F55DFiVvYAF9D7O-qg.png)
@@ -25,10 +27,10 @@ Assigned tasks:
 7.  Settings, Change Password UI
 ![](https://miro.medium.com/max/990/1*BYsQYpcugJ4ldrPu-_UuYQ.png)
 
-8. Sign in/ Sign up / Forgot Password Screen UI
+**8. Sign in/ Sign up / Forgot Password Screen UI - Responsible [Valentina M. Konjukhova](https://github.com/Yahhi), Deadline February 17th, 2020**
 ![](https://miro.medium.com/max/1498/1*RlBF9CtlSPmH34GePZkxKw.png)
 
-**8. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020**
+**9. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23rd, 2020**
 ![](https://miro.medium.com/max/1478/1*seI6wzCq1vGUdgpIFvb4BA.png)
 
 While doing the components please follow the Bloc implementation described here
