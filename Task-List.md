@@ -24,7 +24,7 @@
 8. Sign in/ Sign up / Forgot Password Screen UI
 ![](https://miro.medium.com/max/1498/1*RlBF9CtlSPmH34GePZkxKw.png)
 
-8. My favourites UI
+8. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020
 ![](https://miro.medium.com/max/1478/1*seI6wzCq1vGUdgpIFvb4BA.png)
 
 While doing the components please follow the Bloc implementation described here
