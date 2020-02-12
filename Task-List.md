@@ -24,7 +24,7 @@ Assigned tasks:
 6. Profile, My Orders, UI
 ![](https://miro.medium.com/max/1486/1*mreXNe0N7JppwrQzoOespw.png)
 
-7.  Settings, Change Password UI
+**7.  Settings, Change Password UI - Responsible Prince Srivastava, Deadline February 19th, 2020**
 ![](https://miro.medium.com/max/990/1*BYsQYpcugJ4ldrPu-_UuYQ.png)
 
 **8. Sign in/ Sign up / Forgot Password Screen UI - Responsible [Valentina M. Konjukhova](https://github.com/Yahhi), Deadline February 17th, 2020**
