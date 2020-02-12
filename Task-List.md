@@ -2,7 +2,7 @@
 
 Assigned tasks:
 
-**1. Product Details Screen UI - Resposible  Prashant shishodia**
+**1. Product Details Screen UI - Resposible  Prashant Shishodia, Deadline February 19th, 2020**
 
 **7.  Settings, Change Password UI - Responsible Prince Srivastava, Deadline February 19th, 2020**
 
@@ -12,7 +12,7 @@ Assigned tasks:
 
 ***
 
-**1. Product Details Screen UI - Resposible  Prashant shishodia**
+**1. Product Details Screen UI - Resposible  Prashant Shishodia , Deadline February 19th, 2020**
 ![](https://miro.medium.com/max/1102/1*PsS-F55DFiVvYAF9D7O-qg.png)
 
 2. Product Reviews UI
