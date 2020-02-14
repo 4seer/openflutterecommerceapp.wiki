@@ -10,6 +10,8 @@ Assigned tasks:
 
 **9. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020**
 
+You can find complete list of tasks and issues [here](https://github.com/4seer/openflutterecommerceapp/issues)
+
 ***
 
 **1. Product Details Screen UI - Resposible  Prashant Shishodia , Deadline February 19th, 2020**
