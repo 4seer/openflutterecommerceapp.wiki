@@ -10,7 +10,7 @@ Assigned tasks:
 
 **7.  Settings, Change Password UI - Responsible Prince Srivastava, Deadline February 19th, 2020**
 
-**8. Sign in/ Sign up / Forgot Password Screen UI - Responsible [Valentina M. Konjukhova](https://github.com/Yahhi), Deadline February 17th, 2020**
+**[+] 8. Sign in/ Sign up / Forgot Password Screen UI - Responsible [Valentina M. Konjukhova](https://github.com/Yahhi), Deadline February 17th, 2020, Finished**
 
 **9. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020**
 
