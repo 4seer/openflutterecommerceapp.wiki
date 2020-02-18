@@ -8,6 +8,8 @@ Assigned tasks:
 
 **5. Checkout UI - Responsible [Andrey Poteryahin](https://github.com/4seer), Deadline Feabruary 21st, 2020**
 
+**6. Profile, My Orders, UI - Responsible [Himanshu Sharma](https://github.com/himanshu64)**
+
 **[+/-] 7.  Settings, Change Password UI - Responsible Prince Srivastava, Deadline February 19th, 2020**
 
 **[+] 8. Sign in/ Sign up / Forgot Password Screen UI - Responsible [Valentina M. Konjukhova](https://github.com/Yahhi), Deadline February 17th, 2020, Finished**
@@ -33,7 +35,7 @@ You can find complete list of tasks and issues [here](https://github.com/4seer/o
 **5. Checkout UI - Responsible [Andrey Poteryahin](https://github.com/4seer), Deadline Feabruary 21st, 2020**
 ![](https://miro.medium.com/max/1514/1*0MmjoGvlJdhkPH_gvB1Zsg.png)
 
-6. Profile, My Orders, UI
+**6. Profile, My Orders, UI - Responsible [Himanshu Sharma](https://github.com/himanshu64)**
 ![](https://miro.medium.com/max/1486/1*mreXNe0N7JppwrQzoOespw.png)
 
 **7.  Settings, Change Password UI - Responsible Prince Srivastava, Deadline February 19th, 2020**
