@@ -6,7 +6,6 @@ Assigned tasks:
 
 **2. Product Reviews UI - Responsible [Juan Ignacio Agú](https://github.com/juanagu), Deadline February 23rd, 2020**
 
-**3. Product Filters UI - Responsible [ Ketan Choyal](https://github.com/ketanchoyal/), Deadline February 26, 2020**
 
 **4. Product Cart UI - Responsible [Gowtham Shankar](https://github.com/GowthamShankar007), Deadline February 23rd, 2020**
 
@@ -30,7 +29,7 @@ You can find complete list of tasks and issues [here](https://github.com/4seer/o
 **2. Product Reviews UI - Responsible [Juan Ignacio Agú](https://github.com/juanagu), Deadline February 23rd, 2020**
 ![](https://miro.medium.com/max/1782/1*i_uluHfer5gbDLAl-51-Uw.png)
 
-**3. Product Filters UI - Responsible [ Ketan Choyal](https://github.com/ketanchoyal/), Deadline February 26, 2020**
+**3. Product Filters UI**
 ![](https://miro.medium.com/max/1658/1*T3pVWvyabVrNQidem_lyVw.png)
 
 **4. Product Cart UI - Responsible [Gowtham Shankar](https://github.com/GowthamShankar007), Deadline February 23rd, 2020**
