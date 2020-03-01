@@ -7,17 +7,17 @@ Assigned tasks:
 **[+/-]2. Product Reviews UI - Responsible [Juan Ignacio Agú](https://github.com/juanagu), Deadline February 23rd, 2020**
 
 
-**[+/-] 4. Product Cart UI - Responsible [Gowtham Shankar](https://github.com/GowthamShankar007), Deadline February 23rd, 2020**
+**[+] 4. Product Cart UI - Responsible [Gowtham Shankar](https://github.com/GowthamShankar007), Deadline February 23rd, 2020**
 
 **[+] 5. Checkout UI - Responsible [Andrey Poteryahin](https://github.com/4seer), Deadline Feabruary 21st, 2020**
 
-**6. Profile, My Orders, UI - Responsible [Himanshu Sharma](https://github.com/himanshu64), Deadline February 23rd, 2020**
+**[+] 6. Profile, My Orders, UI - Responsible [Himanshu Sharma](https://github.com/himanshu64), Deadline February 23rd, 2020**
 
-**[+/-] 7.  Settings, Change Password UI - Responsible Prince Srivastava, Deadline February 19th, 2020**
+**[+] 7.  Settings, Change Password UI - Responsible Prince Srivastava, Deadline February 19th, 2020**
 
 **[+] 8. Sign in/ Sign up / Forgot Password Screen UI - Responsible [Valentina M. Konjukhova](https://github.com/Yahhi), Deadline February 17th, 2020, Finished**
 
-**[+/-] 9. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020**
+**[+] 9. My favourites UI - Responsible [Umair Adil](https://github.com/umair13adil), Mid Term Deadline February 23, 2020**
 
 You can find complete list of tasks and issues [here](https://github.com/4seer/openflutterecommerceapp/issues)
 
