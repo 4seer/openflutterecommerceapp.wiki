@@ -4,8 +4,9 @@ Assigned tasks:
 
 **[+] 1. Product Details Screen UI - Resposible  Prashant Shishodia, Deadline February 19th, 2020**
 
-**[+/-]2. Product Reviews UI - Responsible [Juan Ignacio Agú](https://github.com/juanagu), Deadline February 23rd, 2020**
+**[+]2. Product Reviews UI - Responsible [Juan Ignacio Agú](https://github.com/juanagu), Deadline February 23rd, 2020**
 
+**[+] 3. Product Filters UI**
 
 **[+] 4. Product Cart UI - Responsible [Gowtham Shankar](https://github.com/GowthamShankar007), Deadline February 23rd, 2020**
 
